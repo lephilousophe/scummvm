@@ -1,6 +1,16 @@
 For a more comprehensive changelog of the latest experimental code, see:
         https://github.com/scummvm/scummvm/commits/
 
+#### 2026.4.1 (2026-11-28)
+
+ Android:
+   - Allow external applications to launch ScummVM games
+   - Fix a crash when audio stopped being produced intermittently
+   - Fix a crash at startup on older Android versions
+   - Properly reset the application when exiting ScummVM
+   - Properly handle external mouse on Android 8+
+
+
 #### 2026.4.0 "Never-slop" (2026-10-10)
 
  New games:
